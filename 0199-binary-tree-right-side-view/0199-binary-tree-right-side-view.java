@@ -26,11 +26,12 @@ class Solution {
 
         while (!q.isEmpty()) {
             int size = q.size();
-            List<Integer> level = new ArrayList<>();
 
             for (int i = 0; i < size; i++) {
                 TreeNode curr = q.poll();
-                level.add(curr.val);
+                if (i == size - 1) {
+                    result.add(curr.val);
+                }
 
                 if (curr.left != null) {
                     q.offer(curr.left);
@@ -40,8 +41,6 @@ class Solution {
                     q.offer(curr.right);
                 }
             }
-
-            result.add(level.get(level.size() - 1));
         }
 
         return result;
