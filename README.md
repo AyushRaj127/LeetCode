@@ -154,6 +154,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AyushRaj127/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2409-count-days-spent-together](https://github.com/AyushRaj127/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2559-count-vowel-strings-in-ranges](https://github.com/AyushRaj127/LeetCode/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
+| [2833-furthest-point-from-origin](https://github.com/AyushRaj127/LeetCode/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/AyushRaj127/LeetCode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/AyushRaj127/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushRaj127/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -540,6 +541,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0692-top-k-frequent-words](https://github.com/AyushRaj127/LeetCode/tree/main/0692-top-k-frequent-words/) | Medium |
+| [2833-furthest-point-from-origin](https://github.com/AyushRaj127/LeetCode/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AyushRaj127/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Algorithm X
 | Problem Name | Difficulty |
