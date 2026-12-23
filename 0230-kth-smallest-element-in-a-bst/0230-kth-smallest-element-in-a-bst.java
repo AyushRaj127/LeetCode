@@ -14,32 +14,27 @@
  * }
  */
 class Solution {
-    private void dfs(TreeNode root, PriorityQueue<Integer> pq) {
+    int ans = 0;
+    int count = 0;
+
+    private void inorder(TreeNode root, int k) {
         if (root == null) {
             return;
         }
 
-        pq.add(root.val);
+        inorder(root.left, k);
+        count++;
 
-        dfs(root.left, pq);
-        dfs(root.right, pq);
+        if (count == k) {
+            ans = root.val;
+            return;
+        }
+
+        inorder(root.right, k);
     }
 
     public int kthSmallest(TreeNode root, int k) {
-        PriorityQueue<Integer> pq = new PriorityQueue<>();
-        int num = 0;
-
-        dfs(root, pq);
-
-        while (!pq.isEmpty()) {
-            num = pq.poll();
-            k--;
-
-            if (k == 0) {
-                break;
-            }
-        }
-
-        return num;
+        inorder(root, k);
+        return ans;
     }
 }
