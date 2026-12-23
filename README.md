@@ -218,6 +218,7 @@
 | [0226-invert-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/AyushRaj127/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/AyushRaj127/LeetCode/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AyushRaj127/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/AyushRaj127/LeetCode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
@@ -248,6 +249,7 @@
 | [0200-number-of-islands](https://github.com/AyushRaj127/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/AyushRaj127/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AyushRaj127/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/AyushRaj127/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
@@ -278,6 +280,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/AyushRaj127/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0404-sum-of-left-leaves](https://github.com/AyushRaj127/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/AyushRaj127/LeetCode/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AyushRaj127/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushRaj127/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
@@ -304,6 +307,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/AyushRaj127/LeetCode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/AyushRaj127/LeetCode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/AyushRaj127/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
