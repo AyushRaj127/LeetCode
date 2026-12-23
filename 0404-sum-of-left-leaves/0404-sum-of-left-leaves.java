@@ -14,33 +14,20 @@
  * }
  */
 class Solution {
-    int sum = 0;
-
-    private TreeNode dfs(TreeNode root) {
+    public int sumOfLeftLeaves(TreeNode root) {
         if (root == null) {
-            return null;
+            return 0;
         }
 
-        TreeNode left = null;
-        TreeNode right = null;
-
-        if (root.left != null) {
-            left = dfs(root.left);
-        }
-
-        if (root.right != null) {
-            right = dfs(root.right);
-        }
+        int sum = 0;
 
         if (root.left != null && root.left.left == null && root.left.right == null) {
-            sum += left.val;
+            sum += root.left.val;
         }
 
-        return root;
-    }
+        sum += sumOfLeftLeaves(root.left);
+        sum += sumOfLeftLeaves(root.right);
 
-    public int sumOfLeftLeaves(TreeNode root) {
-        dfs(root);
         return sum;
     }
 }
