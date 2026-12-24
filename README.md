@@ -193,6 +193,7 @@
 | [0189-rotate-array](https://github.com/AyushRaj127/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/AyushRaj127/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0263-ugly-number](https://github.com/AyushRaj127/LeetCode/tree/main/0263-ugly-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/AyushRaj127/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/AyushRaj127/LeetCode/tree/main/0367-valid-perfect-square/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/AyushRaj127/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/AyushRaj127/LeetCode/tree/main/0445-add-two-numbers-ii/) | Medium |
@@ -594,4 +595,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0881-boats-to-save-people](https://github.com/AyushRaj127/LeetCode/tree/main/0881-boats-to-save-people/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/AyushRaj127/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
