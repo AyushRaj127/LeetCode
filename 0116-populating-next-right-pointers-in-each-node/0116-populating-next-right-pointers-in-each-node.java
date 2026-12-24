@@ -27,32 +27,22 @@ class Solution {
             return root;
         }
 
-        Queue<Node> q = new ArrayDeque<>();
-        q.offer(root);
+        Node leftmost = root;
 
-        while (!q.isEmpty()) {
-            int size = q.size();
-            List<Node> level = new ArrayList<>();
+        while (leftmost.left != null) {
+            Node curr = leftmost;
 
-            for (int i = 0; i < size; i++) {
-                Node curr = q.poll();
-                level.add(curr);
+            while (curr != null) {
+                curr.left.next = curr.right;
 
-                if (curr.left != null) {
-                    q.offer(curr.left);
+                if (curr.next != null) {
+                    curr.right.next = curr.next.left;
                 }
 
-                if (curr.right != null) {
-                    q.offer(curr.right);
-                }
+                curr = curr.next;
             }
 
-            for (int i = 0; i < size - 1; i++) {
-                Node current = level.get(i);
-                Node next = level.get(i + 1);
-
-                current.next = next;
-            }
+            leftmost = leftmost.left;
         }
 
         return root;
