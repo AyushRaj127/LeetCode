@@ -248,6 +248,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/AyushRaj127/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
@@ -286,6 +287,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0733-flood-fill](https://github.com/AyushRaj127/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/AyushRaj127/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -355,6 +357,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/AyushRaj127/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Bit Manipulation
