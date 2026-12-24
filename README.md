@@ -32,6 +32,7 @@
 | [0304-range-sum-query-2d-immutable](https://github.com/AyushRaj127/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0455-assign-cookies](https://github.com/AyushRaj127/LeetCode/tree/main/0455-assign-cookies/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/AyushRaj127/LeetCode/tree/main/0692-top-k-frequent-words/) | Medium |
+| [0695-max-area-of-island](https://github.com/AyushRaj127/LeetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AyushRaj127/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0735-asteroid-collision](https://github.com/AyushRaj127/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
 | [0766-toeplitz-matrix](https://github.com/AyushRaj127/LeetCode/tree/main/0766-toeplitz-matrix/) | Easy |
@@ -285,6 +286,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/AyushRaj127/LeetCode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0695-max-area-of-island](https://github.com/AyushRaj127/LeetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AyushRaj127/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/AyushRaj127/LeetCode/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
@@ -320,6 +322,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/AyushRaj127/LeetCode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0695-max-area-of-island](https://github.com/AyushRaj127/LeetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AyushRaj127/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
@@ -564,6 +567,7 @@
 | [0130-surrounded-regions](https://github.com/AyushRaj127/LeetCode/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/AyushRaj127/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/AyushRaj127/LeetCode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0695-max-area-of-island](https://github.com/AyushRaj127/LeetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/AyushRaj127/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [0766-toeplitz-matrix](https://github.com/AyushRaj127/LeetCode/tree/main/0766-toeplitz-matrix/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -602,6 +606,7 @@
 | [0130-surrounded-regions](https://github.com/AyushRaj127/LeetCode/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/AyushRaj127/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/AyushRaj127/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
+| [0695-max-area-of-island](https://github.com/AyushRaj127/LeetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushRaj127/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AyushRaj127/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
