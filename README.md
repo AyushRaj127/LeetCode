@@ -249,6 +249,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -287,6 +288,7 @@
 | [0872-leaf-similar-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AyushRaj127/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -318,6 +320,7 @@
 | [0733-flood-fill](https://github.com/AyushRaj127/LeetCode/tree/main/0733-flood-fill/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AyushRaj127/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -353,6 +356,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/AyushRaj127/LeetCode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/AyushRaj127/LeetCode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
