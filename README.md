@@ -53,6 +53,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AyushRaj127/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AyushRaj127/LeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1701-average-waiting-time](https://github.com/AyushRaj127/LeetCode/tree/main/1701-average-waiting-time/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/AyushRaj127/LeetCode/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/AyushRaj127/LeetCode/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AyushRaj127/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1816-truncate-sentence](https://github.com/AyushRaj127/LeetCode/tree/main/1816-truncate-sentence/) | Easy |
@@ -348,6 +349,7 @@
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/AyushRaj127/LeetCode/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/AyushRaj127/LeetCode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/AyushRaj127/LeetCode/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushRaj127/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AyushRaj127/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Binary Tree
@@ -600,6 +602,7 @@
 | [0994-rotting-oranges](https://github.com/AyushRaj127/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/AyushRaj127/LeetCode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/AyushRaj127/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/AyushRaj127/LeetCode/tree/main/1765-map-of-highest-peak/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AyushRaj127/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
